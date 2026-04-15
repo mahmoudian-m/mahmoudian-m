@@ -107,5 +107,5 @@ Currently at **BitBaan Advanced Technologies** (2017–present), where I've ship
 ---
 
 <p align="center">
-  <i>Open to remote opportunities in Data Engineering, DataOps, and Cloud/MLOps roles.</i>
+  <i>Open to remote and relocation opportunities in Data Engineering, DataOps, and Cloud/MLOps roles.</i>
 </p>
